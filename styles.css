@@ -54,15 +54,12 @@ header {
   color: var(--text);
 }
 
-.brand .orb {
-  width: 34px;
-  height: 34px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #1a1020;
-  font-size: 1.1rem;
+.brand img {
+  height: 32px;
+  width: auto;
+  max-width: 84px;
+  object-fit: contain;
+  flex: none;
 }
 
 nav { display: flex; gap: 16px; flex-wrap: wrap; }
